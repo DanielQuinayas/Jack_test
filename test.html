@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Administration Payment Status</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #d4edda;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .payment-container {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header {
+            margin-bottom: 25px;
+        }
+        
+        .header h1 {
+            color: #28a745;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            color: #6c757d;
+            font-size: 16px;
+        }
+        
+        .status-badge {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 10px 20px;
+            border-radius: 20px;
+            display: inline-block;
+            font-weight: 600;
+            margin: 20px 0;
+        }
+        
+        .payment-info {
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 25px 0;
+            text-align: left;
+        }
+        
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .info-row:last-child {
+            border-bottom: none;
+        }
+        
+        .label {
+            color: #6c757d;
+            font-weight: 500;
+        }
+        
+        .value {
+            color: #495057;
+            font-weight: 600;
+        }
+        
+        .amount {
+            color: #28a745;
+            font-size: 24px;
+            font-weight: 700;
+            margin: 15px 0;
+        }
+        
+        .payment-method {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #e9f7ef;
+            border-radius: 10px;
+        }
+        
+        .payment-method i {
+            color: #28a745;
+            font-size: 24px;
+        }
+        
+        .btn-pay {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s;
+            margin-top: 20px;
+        }
+        
+        .btn-pay:hover {
+            background-color: #218838;
+        }
+        
+        .footer {
+            margin-top: 25px;
+            color: #6c757d;
+            font-size: 14px;
+        }
+        
+        .check-icon {
+            color: #28a745;
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="payment-container">
+        <div class="header">
+            <i class="fas fa-check-circle check-icon"></i>
+            <h1>Payment Status</h1>
+            <p>Building Administration Fees</p>
+        </div>
+        
+        <div class="status-badge">
+            <i class="fas fa-check"></i> Up to Date
+        </div>
+        
+        <div class="amount">$450.00</div>
+        
+        <div class="payment-info">
+            <div class="info-row">
+                <span class="label">Resident Name</span>
+                <span class="value">John Smith</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Unit Number</span>
+                <span class="value">Apt 4B</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Building</span>
+                <span class="value">Heritage Towers</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Payment Period</span>
+                <span class="value">June 2023</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Due Date</span>
+                <span class="value">June 15, 2023</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Payment Date</span>
+                <span class="value">June 10, 2023</span>
+            </div>
+        </div>
+        
+        <div class="payment-method">
+            <i class="fab fa-cc-visa"></i>
+            <span>Visa ending in 4532</span>
+        </div>
+        
+        <button class="btn-pay">
+            Make Another Payment
+        </button>
+        
+        <div class="footer">
+            <p>Next payment due: July 15, 2023</p>
+        </div>
+    </div>
+</body>
+</html>
